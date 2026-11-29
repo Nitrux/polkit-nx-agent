@@ -309,6 +309,7 @@ Maui.DialogWindow {
                     label2.text: qsTr("Show PolicyKit action and vendor information.")
                     label2.wrapMode: Text.Wrap
                     template.content: Switch {
+                        enabled: !root.showDetails
                         checked: root.showDetails
                         onToggled: root.showDetails = checked
                     }
