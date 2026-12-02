@@ -128,6 +128,7 @@ Maui.DialogWindow {
         anchors.fill: parent
         clip: true
         spacing: Maui.Style.space.small
+        ScrollBar.vertical.policy: contentHeight > availableHeight ? ScrollBar.AsNeeded : ScrollBar.AlwaysOff
 
         Maui.SectionHeader {
             Layout.fillWidth: true
