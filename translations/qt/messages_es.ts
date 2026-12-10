@@ -5,116 +5,116 @@
         <message>
             <source>Nitrux PolicyKit Agent</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["85283a1a3b475c173feb102d539801d6b9032195f3c77aa9b8ff1219b7ebc1aa", "contextual:406446c32c14a6893671f98ba7c3fbab2c9e28cd5bdf522cbc8171823ca660a5"]]</translatorcomment>
-            <translation>Agente de PolicyKit de Nitrux</translation>
+TolkTolk records: [["9c1b588b08fb69014ccfaebfecabcdbaf195e287ba551632d2ab2cdc949ad201", "contextual:557748c080ff2d6b1c437953a3ee9945bde909f60355afc713d8c6549d7cac74"]]</translatorcomment>
+            <translation>Nitrux PolicyKit Agent</translation>
         </message>
         <message>
             <source>Cancel (%1)</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["052fe2e268f0274746b21dff13c920e2426bd0b7452d182490ace024e05984b9", "contextual:0233a33c8dc39320274c2d9273d96b0a81cdbf9e75d2e9b319f345946efc2274"]]</translatorcomment>
+TolkTolk records: [["052fe2e268f0274746b21dff13c920e2426bd0b7452d182490ace024e05984b9", "contextual:4d47c89ce7c532f1f090cbf47f1a613534bc128a5ae1affcad4907f2f4e00993"]]</translatorcomment>
             <translation>Cancelar (%1)</translation>
         </message>
         <message>
             <source>Authorize</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c567649457f48b2c805f5084be0cdd95ab0947695b61819f8dbec9fd7d747e85", "contextual:5f5306740261fe9985841d6faf95dca01a03d80c76d69cc7235704acc736834a"]]</translatorcomment>
+TolkTolk records: [["c567649457f48b2c805f5084be0cdd95ab0947695b61819f8dbec9fd7d747e85", "contextual:b33670476915d023d8b0c3aaacf6eedd6880788a2b112dfc6e837531ffb590e9"]]</translatorcomment>
             <translation>Autorizar</translation>
         </message>
         <message>
             <source>Authorization Required</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["853787daff07076b5de670c765ab44b438e3fef8751bf746d0f0cdc3fecce7c1", "contextual:f64b56ad7b1bcbc381d76c20ab95fd1082061c6c552cc6b023f368c8b54086e6"]]</translatorcomment>
-            <translation>Se necesita autenticación</translation>
+TolkTolk records: [["7b0d20b62bc47ee64f84eba0a69c00cb46c060b9e3f16d54b2d669135f5c37f0", "contextual:5fddfb3534501cfac0358d04c61eedc92fa5346f69346b426e4957237f2e31c6"]]</translatorcomment>
+            <translation>Se requiere autenticación</translation>
         </message>
         <message>
             <source>Authentication is needed to run the following program as the superuser.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["da493cf44638b255f5b85cd7b7db68ab3128c48a0d711a80698c25d8c3e7a5e2", "contextual:24c54b8ae23520d1d67b1593b0c6af826d986593dde2fc689824265cdc3602e9"]]</translatorcomment>
-            <translation>Se necesita autenticación para ejecutar este programa como superusuario</translation>
+TolkTolk records: [["79dfd540495d20397225e5e41c19415bdb512442be87fdf0ee8462eb559386f0", "contextual:b4eff44a1189ce499d67892cae7c3cae851f90e8aa7a91d9321bcb8203491141"]]</translatorcomment>
+            <translation>Se necesita autenticación para ejecutar el siguiente programa como superusuario.</translation>
         </message>
         <message>
             <source>Authentication is needed to continue</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a37ef3568bda4af83191a1b31b91628e496057614a55f755ca003b29b55a1269", "contextual:6977d517a4203c1f634a4b0e6e6c86271059cc7989b3fe2249d4eb21a5ca5356"]]</translatorcomment>
+TolkTolk records: [["a37ef3568bda4af83191a1b31b91628e496057614a55f755ca003b29b55a1269", "contextual:bc46275bf23dd00ac258d3dde1c98ad5885226ca13910c7aa13389f2fe6c2863"]]</translatorcomment>
             <translation>Se necesita autenticación para continuar</translation>
         </message>
         <message>
             <source>Authentication</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ec4bc93a273199c6b8921364b26ebdcc3263e8cf7194525f0ff4b76f1a5f2915", "contextual:4207bc4f7ad622eee4406f19a17751d3d3ced0b538f46dc876767c7a8f634233"]]</translatorcomment>
+TolkTolk records: [["ec4bc93a273199c6b8921364b26ebdcc3263e8cf7194525f0ff4b76f1a5f2915", "contextual:63f66c8fd3605dcf3a5627ed3f369c95b219b681263155330298d3e6b8d65a9b"]]</translatorcomment>
             <translation>Autenticación</translation>
         </message>
         <message>
             <source>Enter your credentials to authorize this request.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c0d23237ad6121d6f7d6cdf0ed98cc045ae2597f320f66bc0343ed85e992980c", "contextual:912d21645225c7c6038d79ac66f682b90ae1893a75455c6a00742efa99622c49"]]</translatorcomment>
-            <translation>Introduzca sus credenciales para autorizar esta solicitud</translation>
+TolkTolk records: [["485bf682d1f0b171b1440cd3326636fe49001bd05c72d855309c8c9cf35adcd4", "contextual:febcaf042dad8d1acebe7559daaa84cda257534daa79d08063cfd14c8be5a932"]]</translatorcomment>
+            <translation>Introduzca sus credenciales para autorizar esta solicitud.</translation>
         </message>
         <message>
             <source>Password</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["a389a638dec32538f55b0c8dc5c84f84aad65bcd5aacd5f05d36f30b71271a6b", "contextual:9cfd9549d9333435315546d19b6ca240cc1e939cbac4975448bf7298ace8d0ca"]]</translatorcomment>
+TolkTolk records: [["a389a638dec32538f55b0c8dc5c84f84aad65bcd5aacd5f05d36f30b71271a6b", "contextual:496b43d107db7b540ece932b7b7f9872e8c6383eea90241afb676d8ac62e6f64"]]</translatorcomment>
             <translation>Contraseña</translation>
         </message>
         <message>
             <source>Submit PIN</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["ce8fc27b320740f29bb3b20f90608eb5a06c51c76e1fd88a7fb847cefb772478", "contextual:cc4f21bb439eea59fa8d928fdf5dad349e09d2167c842ffe528252574b21aebe"]]</translatorcomment>
+TolkTolk records: [["ce8fc27b320740f29bb3b20f90608eb5a06c51c76e1fd88a7fb847cefb772478", "contextual:17ffdf18ad886580a851cf40a2dd17a97931cfcc42a54910f448f846babfbb0b"]]</translatorcomment>
             <translation>Enviar PIN</translation>
         </message>
         <message>
             <source>Delete digit</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2b69a6e6d5121ddfe6cf284789c0208b1346cdb5b34c1011e7b5507b88e98f82", "contextual:fc4cf5c860310a72607da25eecfa355d3acb6bd5f59c33a462a531db52cb12fa"]]</translatorcomment>
-            <translation>Eliminar dígito</translation>
+TolkTolk records: [["35189859b15f014a65d3aa4c2404c1abb9dc6afac480c0e98a59045e6ec28a31", "contextual:564540931e394bf52655e188d672c8d3143174b188919eff703cdbfa688d6c34"]]</translatorcomment>
+            <translation>Borrar dígito</translation>
         </message>
         <message>
             <source>Fingerprint did not match.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["20bf37cbd2536b5554530269c92312227ed89edbce799f83ecd218a7725c9e78", "contextual:a08baba48f829cb8fabfd2d2734eefb33b77222b2f1f1fb1115040d80b0b8888"]]</translatorcomment>
-            <translation>La huella dactilar no coincidió</translation>
+TolkTolk records: [["ffd7d64cf20ecfe1520014aff16bf81e354097ffcdc9bd061e713abbb4412c11", "contextual:28cf7a51352083205c95a06f5575d1d232246dedf6db35e224f172e005dd05e4"]]</translatorcomment>
+            <translation>El huella dactilar no coincidió.</translation>
         </message>
         <message>
             <source>Place your finger on the sensor.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["0444e3f6b5070a837681f879b10195d7c8bc39df5e7e3bd2cbbb47fc0ceac52f", "contextual:57bab45ef75bb19b3de1f952fb842fb3e7508f4e0d846de16457ec758c6bfd6b"]]</translatorcomment>
-            <translation>Coloque su dedo en el sensor</translation>
+TolkTolk records: [["e09e25630ba97b2f483ab02b6494b4e32514148eca930ed96c56119388a867e7", "contextual:154c8cbff6624ce2b08407beae298c1094a02e99292887999107236c599eeed8"]]</translatorcomment>
+            <translation>Coloque su dedo sobre el sensor.</translation>
         </message>
         <message>
             <source>Show details</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["2328337c1584154c610745b136246d53c47e82f9e9436a672a7573d8015104b6", "contextual:6c0a51a486dc64198e82fb41dee947da4b85841982713aabb9fdb8a2823820ff"]]</translatorcomment>
+TolkTolk records: [["2328337c1584154c610745b136246d53c47e82f9e9436a672a7573d8015104b6", "contextual:81ae9a3f1489326be795e9f693e9d574c709ed85a3be4ab3a6dad565f631bba0"]]</translatorcomment>
             <translation>Mostrar detalles</translation>
         </message>
         <message>
             <source>Show PolicyKit action and vendor information.</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["22d492101c76487121cac936f581483d579465c891965160e726037175c337c4", "contextual:00eca448b11ee7241063f493e832f3f88e19c855d6ee6831bb652770d2d9e2a3"]]</translatorcomment>
-            <translation>Mostrar la acción de PolicyKit e información del proveedor</translation>
+TolkTolk records: [["8f32944a082191decb76c87aac16171d5c907f4a3c2165db5c46532253fcef72", "contextual:ec19b0f462dfa1c0b63057f4a0d8ca42c9cd19ad75fb5d5d7175752ad362b68d"]]</translatorcomment>
+            <translation>Mostrar información sobre la acción de PolicyKit y el proveedor.</translation>
         </message>
         <message>
             <source>Identity</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["d87a763fa72892d9ccf4e11b12a7bf12ed79ba042d93ac50f105e2e0569c8da6", "contextual:64696bfd296bd75c1194d5e415f7301ae8245133c8a76b1db512909260c8a7f0"]]</translatorcomment>
+TolkTolk records: [["d87a763fa72892d9ccf4e11b12a7bf12ed79ba042d93ac50f105e2e0569c8da6", "contextual:5bb00e9a9b0640ed4a962a3b3fddb0c5d05f3d88747a0796bdd583bd90b97c87"]]</translatorcomment>
             <translation>Identidad</translation>
         </message>
         <message>
             <source>Action ID</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["433864a38af215fc3e89d1a40b88811f81dab4eaec178b18c5ae590fe5692873", "contextual:caefa7409419ee63bc6141e6dfaebe4eda4f6e1652f45c853bf826244bc28855"]]</translatorcomment>
+TolkTolk records: [["433864a38af215fc3e89d1a40b88811f81dab4eaec178b18c5ae590fe5692873", "contextual:521f45766730a6101c18f84651fa76a98e921f1e35fb82ec1699a93009f0e596"]]</translatorcomment>
             <translation>ID de Acción</translation>
         </message>
         <message>
             <source>Program</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["c568914e3ab8aab0f258a34128d0c2921d8559cb18c3db87c383a16d40eeec6d", "contextual:c8442aedd71eef0c80bcc03d6d6a2e430ccda1ea30ccd5288791917cc726fc5c"]]</translatorcomment>
+TolkTolk records: [["c568914e3ab8aab0f258a34128d0c2921d8559cb18c3db87c383a16d40eeec6d", "contextual:60a923fe805b11dc60ff58f383d32dbdfd90e1d5cad79193bdddbb6b981f025a"]]</translatorcomment>
             <translation>Programa</translation>
         </message>
         <message>
             <source>Vendor URL</source>
             <translatorcomment>Machine translated by TolkTolk.
-TolkTolk records: [["af03f356197fe2e0d52147ddc898a555360f59ad6dfa54f0868163226075fc82", "contextual:69602df206b2bb9c031b86eff6c3a1a052abc5655cc48e6a10d8f0ef1e9521e9"]]</translatorcomment>
-            <translation>URL del Vendedor</translation>
+TolkTolk records: [["0f3cd015021237bae28cf8770a7d7f4987a0593327e0141e9c8e7a6ebf91c7d2", "contextual:540804c27526fb745b7a7d96fb16fd3c7e4cad72b86cded7b4d545cf9c6c3fa3"]]</translatorcomment>
+            <translation>URL del proveedor</translation>
         </message>
     </context>
 </TS>
